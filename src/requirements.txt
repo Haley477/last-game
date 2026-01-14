@@ -1,0 +1,6 @@
+# Copyright 2025 SERNTEAM.
+
+# To use this file, use `pip[3] install -r requirements.txt`
+pygame
+pylint
+pytest
