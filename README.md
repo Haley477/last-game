@@ -35,15 +35,19 @@ This application generates games tailored to each player, using AI to create uni
 
 ---
 
-## Technologies Used
+## Building the Project
 
-- **Frontend:** React, TailwindCSS  
-- **Backend:** Node.js, Express  
-- **Database:** Prisma, MongoDB  
-- **AI Integration:** AI models for personalized content generation  
-- **Version Control:** Git, GitLab (branches, merge requests, issue tracking)  
+1. Ensure you have Python 3.12+ and its corresponding `pip` package manager
+2. Run `pip install -r src/requirements.txt` to install all necessary dependencies
+3. Run `./last_game.spec` to build the clientside executable
 
----
+See [Users Guide](./documentation/users-guide.md) for more information.
+
+## Running the Application
+
+Simply run the executable generated as a result of building.
+
+See [Users Guide](./documentation/users-guide.md) for more information.
 
 ## Project Overview
 
